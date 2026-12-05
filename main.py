@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # The entry line: 140 characters, 140 bytes in UTF-8; the brief allows 1-240.
+# Verified by running main.py: entry.txt matches LINE exactly, no trailing newline.
 LINE = '$25 buys twelve $2 phone chargers; list them at $5 each on the campus marketplace, pocket $60 by day three, and roll it into a second batch.'
 
 
